@@ -1,0 +1,1007 @@
+html, body {
+  overflow-x: hidden;
+}
+
+body {
+    font-family: "Titillium Web", sans-serif;
+    background-color: rgb(16, 16, 16);
+    color: white;
+}
+
+nav {
+    background-color: black;
+    color: white;
+}
+.navbar {
+    padding: 0;
+}
+.navbar-nav .nav-link {
+    color: white;
+    font-weight: 700;
+    font-size: 20px;
+}
+.social-icons a i {
+color: white;
+}
+
+
+.carousel-item {
+    width: 100%;
+    height: 600px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
+}
+.carousel-item::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.8);
+    z-index: 1;
+}
+
+.carousel-content {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: white;
+    z-index: 2;
+}
+.carousel-content h1 {
+    font-weight: 900;
+      padding-bottom: 8px;
+      font-size: 53px;
+}
+.carousel-content a {
+    text-decoration: none;
+    color: white;
+    position: relative;
+    line-height: 1;
+    padding-left: 15px;
+    font-weight: 600;
+    padding-bottom: 20px;
+}
+.carousel-content p {
+    padding-bottom: 8px;
+    font-weight: 400;
+    color: #EEEEEE;
+}
+
+.carousel-content h1:hover {
+    text-decoration: underline;
+}
+.carousel-content .orange {
+    position: relative; 
+    padding-left: 20px;
+}
+ .carousel-content .orange::before {
+    content: "";
+    height: 10px;
+    width: 10px;
+    background-color: orange;
+    position: absolute;
+    left: 0;
+    top: 25%;
+    transform: translateY(-50%);
+}
+
+.date::before {
+    content: '';
+    border-left: 1px solid;
+    padding-right: 6px;
+    opacity: .9;
+}
+.main-footer abbr {
+    text-decoration: none;
+    color: #EFEFEF;
+}
+
+.taste-text {
+    position: relative;
+    text-align: center;
+}
+.taste-text h1 {
+    font-weight: 900;
+      font-size: 30px;
+      padding-top: 45px;
+      padding-bottom: 10px;
+}
+.taste-text::after {
+    content: '';
+    width: 150px;
+    height: 2px;
+    background-color: white;
+    display: block;
+    margin: 10px auto 0;
+}
+
+.game-section {
+    text-align: center;
+    padding-top: 45px;
+}
+.game-section img {
+    height: 300px;
+    width: 100%;
+}
+.game-section h1 {
+    font-weight: 800;
+      padding-top: 8px;
+      font-size: 30px;
+}
+.game-section p {
+    padding-top: 10px;
+    color: #EFEFEF;
+}
+.game-section a {
+    color: white;
+    font-size: 15px;
+}
+.game-section span {
+    font-size: 13px;
+    font-weight: 700;
+}
+
+
+.horizontal-section {
+    text-align: center;
+    padding-top:50px;
+    width: 100%;
+}
+
+
+
+.review-heading {
+    text-align: center;
+    padding-top: 40px;
+    position: relative;
+    padding-bottom: 20px;
+}
+.review-heading h1 {
+     font-weight: 900;
+      font-size: 30px;
+}
+.review-heading h1::before {
+    content: "";
+    height: 10px;
+    width: 10px;
+    background-color: white;
+    position: absolute;
+    left: 33%;
+    top: 65%;
+    transform: translateY(-50%);
+}
+.review-heading h1::after {
+    content: "";
+    height: 10px;
+    width: 10px;
+    background-color: white;
+    position: absolute;
+    right: 33%;
+    top: 65%;
+    transform: translateY(-50%);
+}
+.review-sec-img {
+     position: relative;   
+}
+.review-sec-img img {
+     height: 500px;
+    width: 100%;
+    
+}
+.rev-content {
+    position: absolute;
+    padding-left: 40px;
+    bottom: 10%;
+    padding-bottom: 10px;
+}
+.rev-content a {
+    text-decoration: none;
+    color: white;
+    padding-left: 20px;
+    font-weight: 600;
+}
+.rev-content a::before {
+    content: "";
+    height: 10px;
+    width: 10px;
+    background-color: orange;
+    position: absolute;
+    left: 6%;
+    top: 6%;
+    transform: translateY(-50%);
+}
+.rev-content h1 {
+    font-weight: 800;
+      font-size: 45px;
+}
+.rev-content h1:hover {
+    text-decoration: underline;
+}
+.rev-content .play-btn {
+    position: absolute;
+    top: -290px;
+    right: 7px;
+    font-size: 65px;
+}
+
+.rev-sec-img2 {
+    position: relative;
+}
+.rev-content2 {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    z-index: 10;
+}
+.rev-sec-img2 img {
+    width: 100%;
+    height: 250px;
+    padding-bottom: 20px;
+}
+.rev-sec-img2 a {
+    text-decoration: none;
+    color: white;
+    padding-left: 15px;
+    font-weight: 700;
+}
+.rev-sec-img2 .first::before {
+    content: "";
+    height: 10px;
+    width: 10px;
+    background-color: orange;
+    position: absolute;
+    left: 0;
+    top: 15%;
+    transform: translateY(-50%);
+}
+.rev-sec-img2 .second::before {
+    content: "";
+    height: 10px;
+    width: 10px;
+    background-color: orange;
+    position: absolute;
+    left: 78px;
+    top: 18%;
+    transform: translateY(-50%);
+}
+.rev-sec-img2 h1 {
+    font-weight: 900;
+      font-size: 25px;
+      padding-top: 5px;
+}
+.third h1:hover {
+    text-decoration: underline;
+}
+
+
+.banner-2 {
+    position: relative;
+    padding: 0;
+    height: 600px;
+    overflow: hidden;
+    padding-top: 90px;
+}
+.banner-2 img {
+    height: 600px;
+    width: 100%;
+}
+.banner-2 .bg-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.banner-2::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.8);
+    z-index: 1;
+}
+.banner-2-content {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
+    text-align: center;
+    z-index: 2;
+    color: white;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 80px;
+}
+
+.banner-2-content img {
+    height: 100px;
+    width: 100px;
+}
+
+.banner-2-content h1 {
+    font-weight: 900;
+    padding-top: 25px;
+        font-size: 55px;
+}
+
+.banner-2-content p {
+    padding-top: 15px;
+    font-weight: 550;
+    font-size: 15px;
+    color: #EFEFEF;
+}
+
+.banner-2-content button {
+    margin-top: 10px;
+}
+
+
+.new {
+    text-align: center;
+}
+.new h1 {
+     font-weight: 800;
+      padding-top: 50px;
+}
+.new-heading h1::before {
+    content: "";
+    height: 10px;
+    width: 10px;
+    background-color: white;
+    position: absolute;
+    left:36% ;
+    margin-top: 25px;
+    transform: translateY(-50%);
+}
+.new-heading h1::after {
+    content: "";
+    height: 10px;
+    width: 10px;
+    background-color: white;
+    position: absolute;
+    right: 36%;
+    margin-top: 25px;
+    transform: translateY(-50%);
+}
+.menu a {
+    text-decoration: none;
+    color: rgba(255, 255, 255, 0.514);
+}
+.menu a:hover {
+    color: white;
+}
+
+
+.new-games {
+    padding-top: 40px;
+}
+.new-games img {
+    display: block;
+    width: 100%;
+}
+.new-games h1 {
+    font-weight:800;
+    font-size: 27px;
+      padding-top: 20px;
+}
+.new-games p {
+    font-weight: 600;
+    font-size: 15px;
+    color: #EFEFEF;
+}
+.new-games a {
+    text-decoration: none;
+    color: white;
+    font-weight: 550;
+}
+.new-games h1:hover {
+text-decoration: underline;
+}
+
+.buttons {
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    padding-top: 55px;
+}
+.buttons a {
+    background-color: rgb(26, 26, 26);
+    color: white;
+    gap: 15px;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.footer-social-icons {
+     display: flex;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    padding-top: 85px;
+    
+}
+.footer-social-icons a {
+    color: white;
+font-size: 25px;
+}
+.footer-navbar {
+    display: flex;
+     text-align: center;
+    justify-content: center;
+    align-items: center;
+    padding-top: 30px;
+}
+.footer-navbar a {
+    text-decoration: none;
+    color: white;
+    font-size: 25px;
+    font-weight: 600;
+}
+.footer-navbar ul {
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+.footer-navbar li {
+    list-style-type: none;
+    
+}
+.footer-navbar a:hover {
+    color: rgb(66, 64, 64);
+}
+.footer-navbar::after {
+    content: '';
+    height: .5px;
+    width: 1100px;
+    background-color: white;
+    display: block;
+}
+.footer {
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    padding-top: 40px;
+    padding-bottom: 30px;
+    font-size: 16px;
+}
+
+
+
+
+@media (max-width: 576px) {
+  * {
+    max-width: 100%;
+    overflow-x: hidden;
+  }
+  .row {
+    margin-left: 0;
+    margin-right: 0;
+  }
+
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+  .carousel-content h1 {
+    font-size: 35px;
+    font-weight: 800;
+  }
+  .carousel-content p {
+    display: none;
+  }
+  .carousel-content span {
+    font-size: 10px;
+  }
+  .carousel-content {
+    overflow: hidden;
+  }
+  .taste-text h1 {
+    font-size: 22px;
+  }
+  .game-section .col-md-4 {
+        overflow: hidden;
+    }
+    .game-section .col-md-4 h1 {
+        overflow: hidden;
+    }
+    .rev-content h1 {
+        font-size: 30px;
+    }
+    .rev-content p {
+        display: none;
+    }
+  .rev-content a::before {
+    left: 11%;
+    top: 5%;
+  }
+  .game-section span {
+    padding-bottom: 8px;
+  }
+  .game-section {
+    overflow: hidden;
+  }
+  .game-section img {
+    overflow: hidden;
+  }
+  .review-heading h1::before {
+    left: 15%;
+    top: 53%;
+  }
+  .review-heading h1::after {
+    right: 15%;
+    top: 53%;
+  }
+  .review-heading h1 {
+    overflow: hidden;
+  }
+  .review-sec-img {
+    padding-bottom: 15px;
+  }
+  .rev-sec-img2 h1 {
+    overflow: hidden;
+  }
+  .rev-content h1 {
+    overflow: hidden;
+  }
+  .banner-2-content h1{
+    font-size: 19px;
+    overflow: hidden;
+  }
+  .new-heading h1::before {
+    left: 16%;
+    
+  }
+  .new-heading h1::after {
+    right: 16%;
+    
+  }
+  .new-games h1 {
+    overflow: hidden;
+  }
+  .new-games p {
+    display: none;
+  }
+  .new-games span {
+    padding-bottom: 4px;
+    padding-top: 2px;
+  }
+  .footer-navbar ul li a {
+    font-size: 18px;
+  }
+  .footer {
+    font-size: 13px;
+  }
+}
+@media (max-width: 400px) and (min-width: 375px) {
+
+  * {
+    max-width: 100%;
+    overflow-x: hidden;
+  }
+
+  .row {
+    margin-left: 0;
+    margin-right: 0;
+  }
+
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+.carousel-content .orange {
+  font-weight: 300;
+  font-size: 12px;
+}
+  .carousel-content h1 {
+    font-size: 20px;   
+    font-weight: 900;
+  }
+
+  .carousel-content p {
+    display: none;
+  }
+
+  .carousel-content span {
+    font-size: 8px;
+    font-weight: 400;
+  }
+
+  .carousel-content {
+    overflow: hidden;
+  }
+
+  .taste-text h1 {
+    font-size: 17px;
+  }
+
+  .game-section .col-md-4 {
+    overflow: hidden;
+  }
+
+  .game-section .col-md-4 h1 {
+    overflow: hidden;
+  }
+
+  .rev-content h1 {
+    font-size: 25px;
+    overflow: hidden;
+  }
+
+  .rev-content p {
+    display: none;
+  }
+
+  .rev-content a::before {
+    left: 14%;
+    top: 12%;
+  }
+
+  .game-section span {
+    padding-bottom: 8px;
+  }
+
+  .game-section,
+  .game-section img {
+    overflow: hidden;
+  }
+
+  .review-heading h1::before {
+    left: 11%;
+    top: 55%;
+  }
+
+  .review-heading h1::after {
+    right: 11%;
+    top: 55%;
+  }
+
+  .review-heading h1 {
+    overflow: hidden;
+  }
+
+  .review-sec-img {
+    padding-bottom: 15px;
+  }
+
+  .rev-sec-img2 h1,
+  .rev-content h1 {
+    overflow: hidden;
+  }
+
+  .banner-2-content h1 {
+    font-size: 22px;
+    overflow: hidden;
+  }
+
+  .new-games h1 {
+    font-weight: 730;
+    overflow: hidden;
+  }
+
+  .new-games p {
+    display: none;
+  }
+
+  .new-games span {
+    padding-bottom: 0px;
+    padding-top: 2px;
+    font-size: 10px;
+  }
+
+  .footer-navbar ul li a {
+    font-size: 14px;
+  }
+
+  .footer {
+    font-size: 12px;
+  }
+}
+
+
+@media (min-width:576px){
+     * {
+    max-width: 100%;
+    overflow-x: hidden;
+  }
+  .row {
+    margin-left: 0;
+    margin-right: 0;
+  }
+
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+
+  .your-section {
+    overflow-x: hidden;
+  }
+  .carousel-content h1 {
+    font-size: 40px;
+    font-weight: 800;
+    
+  }
+  .carousel-content {
+    overflow: hidden;
+  }
+  .taste-text h1 {
+font-size: 19px;
+  }
+  .game-section .col-md-4 {
+        overflow: hidden;
+    }
+    .game-section .col-md-4 h1 {
+        overflow: hidden;
+    }
+  .rev-content a::before {
+    left: 9%;
+    top: 5%;
+  }
+  .game-section span {
+    padding-bottom: 9px;
+  }
+  .game-section {
+    overflow-y: hidden;
+  }
+  .game-section img {
+    overflow: hidden;
+  }
+  .review-heading h1::before {
+    left: 24%;
+    top: 54%;
+  }
+  .review-heading h1::after {
+    right: 24%;
+    top: 54%;
+  }
+  .review-sec-img {
+    padding-bottom: 18px;
+  }
+  .rev-content h1 {
+    overflow: hidden;
+  }
+  .rev-sec-img2 h1 {
+    overflow: hidden;
+  }
+  .banner-2-content h1{
+    font-size: 23px;
+    overflow: hidden;
+  }
+  .banner-2-content p {
+    font-size:13px ;
+  }
+  .new-heading h1 {
+    overflow: hidden;
+  }
+  .new-heading h1::before {
+    left: 28%;
+  }
+  .new-heading h1::after {
+    right: 28%;
+  }
+  .new-games h1 {
+    overflow: hidden;
+  }
+  .new-games span {
+    padding-bottom: 5px;
+    padding-top: 4px;
+  }
+  .footer-navbar li a {
+    font-size: 20px;
+    font-weight: 700;
+  }
+}
+
+@media (min-width:768px) {
+    .taste-text h1 {
+        font-size: 25px;
+    }
+    .game-section .col-md-4 {
+        overflow: hidden;
+    }
+    .game-section .col-md-4 h1 {
+        overflow: hidden;
+    }
+    .review-heading h1 {
+        overflow: hidden;
+    }
+    .review-heading h1::before {
+    left: 30%;
+    top: 54%;
+  }
+  .review-heading h1::after {
+    right: 30%;
+    top: 54%;
+  }
+  .rev-content a::before {
+        left: 10%;
+        top: 4%;
+  }
+  .rev-sec-img2 .second::before {
+    top: 12%;
+  }
+  .rev-sec-img2 .first::before {
+    top: 12%;
+  }
+  .new-heading h1::before {
+    left: 32%;
+  }
+  .new-heading h1::after {
+    right: 32%;
+  }
+  .new-games span {
+    font-size: 11px;
+  }
+  .new-games h1 {
+    font-size: 17px;
+    font-weight: 750;
+  }
+  .new-games p {
+    font-size: 11px;
+    font-weight: 400;
+  }
+  .footer-navbar ul li a{
+    font-size: 17px;
+  }
+  .footer {
+    font-size: 15px;
+  }
+}
+
+@media (min-width:992px) {
+    .carousel-content h1 {
+        font-size: 50px;
+    }
+    .taste-text h1 {
+        font-size: 35px;
+    }
+    .game-section .col-md-4 {
+        overflow: hidden;
+    }
+    .game-section .col-md-4 h1 {
+        overflow: hidden;
+    }
+.review-heading h1::before {
+    left: 35%;
+}
+.review-heading h1::after {
+    right: 35%;
+}
+.rev-content a::before {
+    left: 7%;
+    top: 6%;
+}
+.banner-2-content h1 {
+    font-size: 30px;
+}
+.new-heading h1::before {
+    left: 34%;
+}
+.new-heading h1::after {
+    right: 34%;
+}
+.new-heading h1 {
+    overflow: hidden;
+}
+.new-games h1 {
+    font-size: 23px;
+    overflow: hidden;
+}
+.new-games p {
+    font-size: 16px;
+}
+.new-games span {
+    font-size: 14px;
+}
+.rev-content h1 {
+    overflow: hidden;
+}
+.rev-sec-img2 h1 {
+    overflow: hidden;
+}
+}
+
+@media (min-width:1200px) {
+    .carousel-content .orange{
+        font-size: 18px;
+    }
+    .carousel-content h1 {
+        font-size: 60px;
+        overflow: hidden;
+    }
+    .carousel-content p {
+        font-size: 20px;
+        font-weight: 400;
+    }
+    .carousel-content span {
+        font-size: 20px;
+    }
+    .taste-text h1 {
+        font-size: 36px;
+    }
+    .new-games h1 {
+        overflow: hidden;
+    }
+    .new-heading h1 {
+        overflow: hidden;
+    }
+    .game-section p {
+        font-size: 18px;
+    }
+    .game-section span {
+        font-size: 16px;
+    }
+    .review-heading h1 {
+        font-size: 35px;
+        overflow: hidden;
+    }
+    .review-heading h1::before {
+        left: 36%;
+    }
+    .review-heading h1::after{
+        right: 36%;
+    }
+    .rev-content a {
+        font-size: 18px;
+    }
+    .rev-content a::before {
+        left: 6%;
+        top: 7%;
+    }
+    .rev-content p {
+        font-size: 20px;
+        font-weight: 400;
+    }
+    .rev-content a {
+        font-size: 18px;
+        font-weight: 600;
+    }
+    .rev-content h1 {
+        overflow: hidden;
+    }
+    .rev-sec-img2 .first::before {
+        top: 16%;
+    }
+    .rev-sec-img2 .second::before {
+        top: 16%;
+    }
+    .banner-2-content h1 {
+        font-size: 37px;
+    }
+    .banner-2-content p {
+        font-size: 15px;
+        font-weight: 600;
+    }
+    .new-games h1 {
+        font-size: 27px;
+    }
+    .new-games p {
+        font-size: 17px;
+        font-weight: 400;
+    }
+    .new-games span {
+        font-size: 16px;
+        font-weight: 700;
+    }
+    .new-heading h1::before {
+        left: 37% ;
+    }
+    .new-heading h1::after {
+        right: 37% ;
+    }
+    .footer-navbar ul li a {
+        font-size: 23px;
+    }
+    .footer {
+        font-size: 16px;
+    }
+}
+
